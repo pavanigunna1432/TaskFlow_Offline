@@ -1,5 +1,36 @@
 # TaskFlow Offline To-Do App
 
+A simple and user-friendly Offline To-Do List web application.
+
+## 🌐 Live Demo
+
+[Click here to use TaskFlow Offline](https://pavanigunna1432.github.io/TaskFlow_Offline/)
+
+## ✨ Features
+
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Works offline
+- Simple and responsive design
+
+## 🛠️ Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Service Worker
+- GitHub Pages
+
+## 📱 Project Preview
+
+TaskFlow Offline is a lightweight To-Do List application designed to manage daily tasks easily.
+
+## 🚀 Deployment
+
+The project is deployed using GitHub Pages.
+# TaskFlow Offline To-Do App
+
 ## GitHub Pages
 1. Create a GitHub repository.
 2. Upload all files in this folder to the repository root.
